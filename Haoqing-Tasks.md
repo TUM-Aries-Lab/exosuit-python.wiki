@@ -6,3 +6,9 @@ IMU
 - reading values
 - recording values
 - sensor fusion
+
+Motor
+- initialization
+- exception handling
+- reading values
+- recording values
