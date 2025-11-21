@@ -1,4 +1,4 @@
-Software design and implementation
+Software design and implementation (4 months)
 
 IMU
 - initialization
@@ -11,4 +11,13 @@ Motor
 - initialization
 - exception handling
 - reading values
+- enable
+- send control
 - recording values
+
+Servo
+- initialization
+- exception handling
+- sending control
+- enable
+
