@@ -21,3 +21,14 @@ Servo
 - sending control
 - enable
 
+
+#1 Tasks:
+imu hardware
+motor hardware
+
+imu software
+motor software
+
+read imu data to orientation
+
+orientation to gait phase info
