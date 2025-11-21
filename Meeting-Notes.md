@@ -19,3 +19,15 @@ Questions for Jacob
 Nathalie Tasks:
 - Wiring design
 - Communication for IMU
+
+List components
+- servos
+- motors
+- battery
+- imus
+- on off button
+- tensioning button
+- enable motor button
+- clutch switch
+- rotary encoder
+- led for showing errors
