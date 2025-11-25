@@ -10,4 +10,3 @@ Tasks
 
 For us:
 - [ ] Ask Marwan for a thesis template
-- [ ] 
