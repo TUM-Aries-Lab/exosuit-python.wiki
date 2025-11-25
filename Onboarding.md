@@ -7,6 +7,7 @@ Checklist:
 - [ ] Complete your first pull request.
 - [ ] Add to the lab WhatsApp group.
 - [ ] Remote ssh into Jetson.
+- [ ] Setup remote ssh with your IDE.
 - [ ] Read the exosuit paper.
 - [ ] Walk through Wiki and Project pages.
 - [ ] Add any edits that you suggest making.
