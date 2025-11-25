@@ -1,7 +1,5 @@
 # Exosuit Project Wiki
 
-## Overview
-
 Welcome to the documentation hub for the Exosuit platform.
 This wiki provides a structured overview of the hardware, software, sensing modalities, control algorithms, communication stack, and experimental workflows.
 
