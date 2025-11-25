@@ -9,10 +9,9 @@ Use the sidebar or the links below to navigate through the sections.
 
 The ip address and the password can be found [here](https://docs.google.com/spreadsheets/d/1zfrnUeZb_Gx9xm-Us5iH5uHPZlkVF48j1vnSWtoouW8/edit?gid=1179146939#gid=1179146939)
 
+## Control Algorithms
 
-## Firmware & Embedded Software
-
-## Control & Estimation Algorithms
+## State Estimation Algorithms
 
 ## Communication & Data Pipeline
 
