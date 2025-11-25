@@ -11,3 +11,4 @@ Checklist:
 - [ ] Read the exosuit paper.
 - [ ] Walk through Wiki and Project pages.
 - [ ] Add any edits that you suggest making.
+- [ ] Give us feedback on the process!
