@@ -1,4 +1,4 @@
-2025-11-21 Nathalie and Tony
+### 2025-11-21 Nathalie and Tony
 - Discuss adding Huimin's student to the project as well.
 - Electronics and software (Jacob keeps hardware ownership)
 - Hannes 1.5-2 months (imu communication)
